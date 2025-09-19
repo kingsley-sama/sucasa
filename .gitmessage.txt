@@ -1,0 +1,46 @@
+# -------------------- Commit Message Template --------------------
+
+# Format: <type>(<scope>): <summary>
+#
+# Example: feat(auth): add JWT refresh token support
+
+# Summary (required):
+# - Use imperative mood (e.g., "add", "fix", "update")
+# - Keep under 50 characters
+# - Scope is optional, but encouraged for clarity
+
+<type>(<scope>): <short summary>
+
+# -----------------------------------------------------------------
+
+# Body (optional but recommended for non-trivial changes):
+# - Explain WHY the change was made (not just what was done)
+# - Mention trade-offs, reasoning, and impact
+# - Wrap lines at 72 characters
+#
+# Example:
+# Added refresh token rotation in authentication service.
+# This improves security by limiting token reuse.
+# Affects mobile and web login flows.
+
+# -----------------------------------------------------------------
+
+# Footer (optional):
+# - Reference related issues (e.g., Closes #123, Fixes #456)
+# - Mention BREAKING CHANGES if any
+#
+# Example:
+# Closes #101
+# BREAKING CHANGE: /users API now requires authentication.
+
+# -------------------- Allowed Types --------------------
+# feat:     A new feature
+# fix:      A bug fix
+# docs:     Documentation only changes
+# style:    Code style/formatting (no logic change)
+# refactor: Code changes that neither fix a bug nor add a feature
+# perf:     Performance improvements
+# test:     Adding or updating tests
+# build:    Changes to build system, CI/CD, or dependencies
+# chore:    Maintenance, tooling, or misc tasks
+# ci:       CI/CD related changes
