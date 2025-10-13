@@ -1,0 +1,29 @@
+- #### Leads 
+  - The automation kicks in and checks if the client provided details about what service they require
+  - sends them a link to our hosted google form or web ui to collect more information. 
+  - Stores the detail , 
+  - Gives a verdict on the client (no, yes, vip )
+  - sends a message to the right team on any platform to follow up on the lead
+  - sends another message for update on the client to the team
+  - If there was follow up it logs the client as needed 
+  - if vip reaches out to bussiness owner also to let them know there's a vip client in the house
+  - sends a follow up to the client after some days to ensure they have gotten the informations they need
+  - saves this to an database excel table for easy visualization
+- #### HR
+  - Hires New employee
+  - fill their data in a form
+  - all neccessary company accounts are created for them automatically
+  - adds employe to the neccessary groups on chats on channels like whattsapp, slack , clickup
+  - Send them unboarding task and waits for feedback
+  - task completed by new hire 
+  - then we could and
+- #### 
+
+  -   logo
+  -   banner for linkedin
+  -   banner for twitter
+  -   theme items ( typography and colors)
+  -   the medias for the website
+  -   square images of logo or brand identity for profile pictures
+  -   we post quotes and motivational items so we will like to have blanc page to add quotes or list out services it will have brand log white background is preffered
+  -   any othere items you might consider to add
